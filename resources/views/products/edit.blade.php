@@ -1,0 +1,1 @@
+<form action="{{ route('products.update', $product->id) }}" method="POST" novalidate>
